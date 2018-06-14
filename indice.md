@@ -17,6 +17,5 @@
 15. Organigrama	
 16. Descripción de funciones	
 17. Glosario.
-18.Firmas de revisión	
-19. Firmas de autorización	
+
 

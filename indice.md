@@ -1,1 +1,7 @@
-Welcome to the proyecto_final_3ro wiki!
+Nombre Del proyecto
+Antecedentes
+Objetivo General Del proyecto
+Objetivos Específicos
+Metas
+Problemática
+Solución
